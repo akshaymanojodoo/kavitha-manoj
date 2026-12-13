@@ -187,7 +187,7 @@ document.getElementById('go').onclick=()=>{document.getElementById('gate').class
 const z=document.getElementById('zoom');
 document.querySelectorAll('section:not(.hero) img').forEach(i=>{i.dataset.z=1;i.onclick=()=>{z.firstChild.src=i.src;z.firstChild.alt=i.alt;z.classList.add('on')}});
 z.onclick=()=>z.classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape')z.classList.remove('on')});
-const song=new Audio('music.mp3');song.loop=true;let note;
+const song=new Audio('new_music.mp3');song.loop=true;let note;
 function playSong(){if(!note){note=document.createElement('button');note.id='note';note.type='button';note.textContent='\u266B';document.body.append(note);note.onclick=()=>{if(song.paused)playSong();else song.pause()};
  const show=()=>{note.classList.toggle('off',song.paused);note.setAttribute('aria-label',song.paused?'Play music':'Pause music')};song.onplay=song.onpause=show}
  song.play().catch(()=>note.classList.add('off'))}
