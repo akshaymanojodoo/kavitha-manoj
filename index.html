@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kavitha and Manoj · 29th Anniversary</title>
+<meta name="claude:search" content="A 29th wedding anniversary tribute page in emerald and gold. Scroll to light 29 lamps, see family photos and read a letter from the children.">
+<style>
+@media(min-width:800px){.hero .pic{-webkit-mask-image:linear-gradient(90deg,#000 74%,transparent);mask-image:linear-gradient(90deg,#000 74%,transparent)}}
+@font-face{font-family:'Cinzel';src:url(fonts/cinzel-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Cinzel';src:url(fonts/cinzel-latin-700-normal.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant';src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant';src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant';src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:'Pinyon';src:url(fonts/pinyon-script-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'ManjariL';src:url(fonts/manjari-malayalam-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+:root{--bg:#072a22;--bg2:#0b3a2e;--gold:#d8b25e;--light:#f8e7b0;--cream:#fbf5e6}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--bg);color:var(--cream);font:500 20px/1.65 'Cormorant',Georgia,serif;text-align:center;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.gold{background:linear-gradient(105deg,#9d7428,#fff1bd 38%,#c99a3a 62%,#f8e7b0);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite alternate}
+@keyframes sheen{to{background-position:100% 0}}
+.script{font-family:'Pinyon',cursive;font-weight:400}
+.caps{font-size:13px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold)}
+.ml{font-family:ManjariL,Manjari,sans-serif;font-size:.86em;line-height:2}
+section{padding:84px 20px;position:relative}
+h2{font:400 clamp(46px,9vw,76px)/1.15 'Pinyon',cursive;margin:6px 0 30px;padding:0 6px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s,transform 1s}.rv.in{opacity:1;transform:none}
+.hero{min-height:100svh;padding:0;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden}
+.hero .pic{position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;animation:kb 18s ease-in-out infinite alternate}
+.hero .pic img{object-position:50% 0}
+.hero .pic::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,var(--bg))}
+@keyframes kb{to{transform:scale(1.07)}}
+.hero .txt{position:relative;z-index:1;margin-top:-64px;padding:0 16px 34px}
+.num{font-size:clamp(150px,42vw,260px);font-weight:600;line-height:.86;letter-spacing:-.02em;filter:drop-shadow(0 8px 24px rgba(0,0,0,.6))}
+.hero h1{font:400 clamp(52px,13vw,96px)/1.2 'Pinyon',cursive}
+@media(min-width:800px){.hero .pic{position:absolute;inset:0 auto 0 0;width:52%;aspect-ratio:auto}.hero .pic::after{inset:0 0 0 auto;width:22%;height:auto;background:linear-gradient(90deg,transparent,var(--bg))}.hero .txt{margin-top:0}.hero{justify-content:center;align-items:flex-end}.hero .txt{width:48%;padding:40px}}
+.lamps{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 8px;max-width:520px;margin:34px auto 26px}
+.lamp{width:44px;height:52px;position:relative}
+.lamp::before{content:"";position:absolute;left:50%;bottom:0;width:36px;height:17px;margin-left:-18px;border-radius:3px 3px 20px 20px;background:linear-gradient(#e6c374,#8d661f)}
+.lamp::after{content:"";position:absolute;left:50%;bottom:18px;width:13px;height:24px;margin-left:-6.5px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:radial-gradient(circle at 50% 70%,#fff8d0,#ffbd3d 55%,#e8641c);opacity:.07;transform:scale(.5);transform-origin:bottom;transition:.45s}
+.lamp.lit::after{opacity:1;transform:none;box-shadow:0 0 18px 7px rgba(255,170,50,.45);animation:flick 1.2s ease-in-out infinite alternate}
+@keyframes flick{to{transform:scale(.88,1.12)}}
+.count{font-size:54px;line-height:1;color:var(--light)}
+.frames{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;max-width:1050px;margin:0 auto}
+.arch{width:min(310px,82vw);aspect-ratio:3/4;border-radius:999px 999px 14px 14px;border:1px solid var(--gold);padding:8px}
+.arch img{border-radius:999px 999px 8px 8px}
+.family{background:var(--bg2)}
+.wide{max-width:900px;margin:0 auto 22px;border:1px solid var(--gold);padding:8px;border-radius:16px}
+.wide img{border-radius:10px;height:auto}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;max-width:900px;margin:0 auto}
+.grid figure{width:min(420px,100%);background:var(--cream);padding:7px 7px 7px;border-radius:6px;box-shadow:0 18px 30px -16px #000}
+.grid img{height:auto}
+.grid{align-items:center}
+.grid figure:nth-child(odd){transform:rotate(-1.6deg)}.grid figure:nth-child(even){transform:rotate(1.6deg)}
+.letter{background:var(--cream);color:#3b2a14}
+.letter .box{max-width:640px;margin:0 auto;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;padding:46px 24px;border-radius:14px}
+.letter p+p{margin-top:18px}
+.letter h2{color:#0b3a2e}
+.sign{font:400 52px/1.3 'Pinyon',cursive;color:#8a1f30;margin-top:22px}
+footer{padding:80px 20px 40px}
+.then{background:radial-gradient(circle at 50% 0,#3a2a17,#1c140b 70%)}
+.album{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:30px;max-width:1000px;margin:0 auto}
+.print{width:min(360px,100%);background:#f7efdc;padding:12px;box-shadow:0 26px 40px -18px #000;color:#4a3618}
+.print img{height:auto}.print figcaption{font:400 30px/1.6 'Pinyon',cursive}
+.print:nth-child(odd){transform:rotate(-1.8deg)}.print:nth-child(even){transform:rotate(1.5deg)}
+.print.rv:not(.in){opacity:0}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---- luxe finish ---- */
+:root{--bg:#06110e;--bg2:#0a1d18;--gold:#cfa95c;--light:#f6e3ae;--cream:#f8f1e0}
+body{background:radial-gradient(ellipse 120% 60% at 50% 0,#0f2f26,var(--bg) 60%) var(--bg)}
+.caps{font-family:'Cinzel',serif;font-weight:500;font-size:12px}
+.num{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(130px,38vw,230px)}
+h2,.hero h1{line-height:1.2;padding-bottom:6px}
+.hero .txt h1{font-size:clamp(62px,16vw,104px)}
+section>h2.gold::after,.hero h1::after{content:"";display:block;width:190px;height:11px;margin:6px auto 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='11'%3E%3Cg fill='%23cfa95c'%3E%3Cpath d='M0 5h78v1H0zM112 5h78v1h-78zM95 0l5.5 5.5L95 11l-5.5-5.5z'/%3E%3Ccircle cx='84' cy='5.5' r='2'/%3E%3Ccircle cx='106' cy='5.5' r='2'/%3E%3C/g%3E%3C/svg%3E") center no-repeat}
+.hero::before{content:"";position:absolute;inset:12px;border:1px solid rgba(207,169,92,.7);outline:1px solid rgba(207,169,92,.3);outline-offset:4px;z-index:2;pointer-events:none}
+.arch{box-shadow:0 0 0 5px var(--bg),0 0 0 6px rgba(207,169,92,.45),0 40px 60px -30px #000;margin-bottom:6px}
+.wide,.grid figure{box-shadow:0 34px 50px -28px #000}
+.grid figure{background:linear-gradient(135deg,#8d6a26,#f6e3ae 30%,#b08b3e 55%,#f6e3ae 80%,#8d6a26);padding:3px;border-radius:4px}
+.grid figure:nth-child(n){transform:none}
+.then{background:radial-gradient(circle at 50% 0,#2c2013,#0d0a06 70%);border-block:1px solid rgba(207,169,92,.35)}
+.family{background:linear-gradient(var(--bg2),var(--bg));border-top:1px solid rgba(207,169,92,.35)}
+.letter{background:radial-gradient(circle,#fffaf0,#efe3c6)}
+.letter .box{box-shadow:0 40px 60px -40px rgba(60,40,10,.6)}
+img[data-z]{cursor:zoom-in}
+#gate{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px;background:radial-gradient(circle at 50% 40%,#123a2f,#040b09 75%);transition:opacity 1.2s,visibility 1.2s,transform 1.2s}
+#gate.out{opacity:0;visibility:hidden;transform:scale(1.12)}
+#gate::before{content:"";position:absolute;inset:14px;border:1px solid var(--gold);outline:1px solid rgba(207,169,92,.35);outline-offset:5px;pointer-events:none}
+.mono{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);box-shadow:inset 0 0 0 7px #0b241d,inset 0 0 0 8px rgba(207,169,92,.6),0 0 60px rgba(207,169,92,.25);font:400 44px/1.3 'Pinyon',cursive;white-space:nowrap}
+.hero{background:var(--bg)}
+.hero h1 b{display:block;font-weight:400;font-size:.8em;line-height:.8}
+.hero .pic::after{display:none}
+@media(max-width:799px){.hero .pic{-webkit-mask-image:linear-gradient(#000 68%,transparent 99%);mask-image:linear-gradient(#000 68%,transparent 99%)}.num{font-size:32vw}.hero .txt{margin-top:-84px}.hero .txt h1{font-size:58px;line-height:1.05}}
+#gate button{font:500 12px 'Cinzel',serif;letter-spacing:.34em;text-transform:uppercase;color:#1c1405;background:linear-gradient(110deg,#a57d2e,#ffeeb5 45%,#b98d36);border:0;border-radius:40px;padding:17px 36px;cursor:pointer;margin-top:10px}
+body.locked{overflow:hidden}
+#zoom{position:fixed;inset:0;z-index:30;background:rgba(2,6,5,.96);display:none;place-items:center;padding:16px;cursor:zoom-out}
+#zoom.on{display:grid}#zoom img{width:auto;height:auto;max-width:100%;max-height:92svh;object-fit:contain;border:1px solid var(--gold);padding:5px}
+</style>
+</head>
+<body class="locked">
+<div id="gate">
+  <div class="caps">29th wedding anniversary</div>
+  <div class="mono"><span class="gold">K &amp; M</span></div>
+  <div class="caps">14 · 12 · 1997</div>
+  <button id="go">Open with love</button>
+</div>
+<div id="zoom"><img alt=""></div>
+<section class="hero">
+  <div class="pic"><img src="photos/hero.jpg" alt="Kavitha and Manoj"></div>
+  <div class="txt">
+    <div class="caps">Happy anniversary</div>
+    <div class="num gold">29</div>
+    <div class="caps">Years of togetherness</div>
+    <h1 class="gold">Kavitha<b>&amp;</b>Manoj</h1>
+    <div class="caps">14 December</div>
+  </div>
+</section>
+
+<section class="then">
+  <div class="caps rv">14 December 1997</div>
+  <h2 class="gold rv">Where it all began</h2>
+  <div class="album">
+    <figure class="print rv"><img src="photos/then1.jpg" alt="Kavitha and Manoj on their wedding day" loading="lazy"></figure>
+    <figure class="print rv"><img src="photos/then2.jpg" alt="Wedding studio portrait dated 14 December 1997" loading="lazy"></figure>
+    <figure class="print rv"><img src="photos/then4.jpg" alt="Close view of the wedding day" loading="lazy"></figure>
+    <figure class="print rv"><img src="photos/then3.jpg" alt="Studio portrait of Kavitha and Manoj" loading="lazy"></figure>
+    <figure class="print rv"><img src="photos/then5.jpg" alt="Studio wedding collage" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="light">
+  <div class="caps rv">1997 to 2026 · One lamp for every year</div>
+  <h2 class="gold rv">29 years of light</h2>
+  <div class="lamps" id="lamps"></div>
+  <div class="count"><span id="n">0</span></div>
+  <div class="caps">years, and still glowing</div>
+</section>
+
+<section>
+  <div class="caps rv">Amma &amp; Achan</div>
+  <h2 class="gold rv">Just the two of you</h2>
+  <div class="frames">
+    <figure class="arch rv"><img src="photos/two1.jpg" alt="Kavitha and Manoj in the garden" loading="lazy"></figure>
+    <figure class="arch rv"><img src="photos/two2.jpg" alt="Kavitha and Manoj standing together" loading="lazy"></figure>
+    <figure class="arch rv"><img src="photos/two3.jpg" alt="Kavitha and Manoj at a temple" loading="lazy"></figure>
+    <div class="wide rv" style="width:100%;margin:0 auto"><img src="photos/two4.jpg" alt="Kavitha and Manoj" loading="lazy"></div>
+    <figure class="arch rv"><img src="photos/two5.jpg" alt="Kavitha and Manoj" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="family">
+  <div class="caps rv">What you built</div>
+  <h2 class="gold rv">Our little world</h2>
+  <div class="wide rv"><img src="photos/fam.jpg" alt="The family sitting together"></div>
+  <div class="grid">
+    <figure class="rv"><img src="photos/f1.jpg" alt="Family at the beach" loading="lazy"></figure>
+    <figure class="rv"><img src="photos/f2.jpg" alt="Family selfie" loading="lazy"></figure>
+    <figure class="rv"><img src="photos/f3.jpg" alt="Family selfie at home" loading="lazy"></figure>
+    <figure class="rv"><img src="photos/f4.jpg" alt="Family selfie outdoors" loading="lazy"></figure>
+  </div>
+  <div class="wide rv" style="margin-top:28px"><img src="photos/f5.jpg" alt="Family behind a flower wall" loading="lazy"></div>
+</section>
+
+<section class="letter">
+  <div class="box rv">
+    <h2>Dear Amma &amp; Achan</h2>
+    <p>Twenty-nine years ago you chose each other, and you have kept choosing each other every day since.</p>
+    <p>Thank you for every sacrifice, every worry and every time you put us first. Happy 29th anniversary. We love you.</p>
+    <p class="ml">ഇരുപത്തിയൊമ്പത് വർഷങ്ങൾ! ഞങ്ങൾക്കായി നിങ്ങൾ ചെയ്ത ഓരോ കാര്യത്തിനും നന്ദി. അമ്മയ്ക്കും അച്ഛനും വിവാഹ വാർഷിക ആശംസകൾ.</p>
+    <div class="sign">Ajay &amp; Akshay</div>
+  </div>
+</section>
+
+<footer>
+  <div class="caps">Best wishes from</div>
+  <h2 class="gold">Ajay &amp; Akshay</h2>
+  <div class="caps" style="font-size:11px">Made with love · OCCAZORA</div>
+</footer>
+<canvas id="c"></canvas>
+<script>
+document.getElementById('go').onclick=()=>{document.getElementById('gate').classList.add('out');document.body.classList.remove('locked');scrollTo(0,0)};
+const z=document.getElementById('zoom');
+document.querySelectorAll('section:not(.hero) img').forEach(i=>{i.dataset.z=1;i.onclick=()=>{z.firstChild.src=i.src;z.firstChild.alt=i.alt;z.classList.add('on')}});
+z.onclick=()=>z.classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape')z.classList.remove('on')});
+const box=document.getElementById('lamps');
+for(let i=0;i<29;i++){const d=document.createElement('div');d.className='lamp';box.append(d)}
+let started=false;
+function light(){if(started)return;started=true;let i=0;const t=setInterval(()=>{box.children[i].classList.add('lit');document.getElementById('n').textContent=++i;if(i===29)clearInterval(t)},110)}
+if('IntersectionObserver' in window){
+ new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){light();o.disconnect()}},{threshold:.3}).observe(box);
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}else{light();document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'))}
+const c=document.getElementById('c'),x=c.getContext('2d');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ const size=()=>{c.width=innerWidth;c.height=innerHeight};size();addEventListener('resize',size);
+ const P=Array.from({length:30},(_,i)=>({x:Math.random(),y:Math.random(),r:1.5+Math.random()*3.5,s:.0004+Math.random()*.0009,a:Math.random()*6,col:i%3?'#f8e7b0':'#fff'}));
+ (function draw(){x.clearRect(0,0,c.width,c.height);for(const p of P){p.y=(p.y+p.s)%1.03;p.a+=.015;x.globalAlpha=.35+.35*Math.sin(p.a*2);x.fillStyle=p.col;x.beginPath();x.ellipse(p.x*c.width+Math.sin(p.a)*16,p.y*c.height,p.r,p.r*.6,p.a,0,7);x.fill()}requestAnimationFrame(draw)})();
+}
+</script>
+</body>
+</html>
