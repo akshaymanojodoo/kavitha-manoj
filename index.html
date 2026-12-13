@@ -98,6 +98,12 @@ img[data-z]{cursor:zoom-in}
 body.locked{overflow:hidden}
 #zoom{position:fixed;inset:0;z-index:30;background:rgba(2,6,5,.96);display:none;place-items:center;padding:16px;cursor:zoom-out}
 #zoom.on{display:grid}#zoom img{width:auto;height:auto;max-width:100%;max-height:92svh;object-fit:contain;border:1px solid var(--gold);padding:5px}
+.song{margin:56px auto 0;max-width:640px}
+.song .name{font-size:30px;margin-top:10px;color:var(--light)}
+.song .from{opacity:.75;font-size:18px;margin-bottom:18px}
+#play{font:600 13px/1 'Cinzel',serif;letter-spacing:.2em;text-transform:uppercase;color:#0a1d18;background:linear-gradient(105deg,#c99a3a,#fff1bd,#c99a3a);border:0;border-radius:40px;padding:18px 30px;cursor:pointer}
+#player iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gold);border-radius:6px}
+.song a{display:inline-block;margin-top:14px;color:var(--gold);font-size:17px}
 </style>
 </head>
 <body class="locked">
@@ -162,6 +168,13 @@ body.locked{overflow:hidden}
     <figure class="rv"><img src="photos/f4.jpg" alt="Family selfie outdoors" loading="lazy"></figure>
   </div>
   <div class="wide rv" style="margin-top:28px"><img src="photos/f5.jpg" alt="Family behind a flower wall" loading="lazy"></div>
+  <div class="song rv">
+    <div class="caps">Our family song</div>
+    <p class="name">Ee Shishirakaalam</p>
+    <p class="from">Jacobinte Swargarajyam</p>
+    <div id="player"><button id="play" type="button">&#9654;&nbsp; Play our song</button></div>
+    <a href="https://www.youtube.com/watch?v=JEeEApK-XqE" target="_blank" rel="noopener">Open on YouTube</a>
+  </div>
 </section>
 
 <section class="letter">
@@ -185,6 +198,7 @@ document.getElementById('go').onclick=()=>{document.getElementById('gate').class
 const z=document.getElementById('zoom');
 document.querySelectorAll('section:not(.hero) img').forEach(i=>{i.dataset.z=1;i.onclick=()=>{z.firstChild.src=i.src;z.firstChild.alt=i.alt;z.classList.add('on')}});
 z.onclick=()=>z.classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape')z.classList.remove('on')});
+document.getElementById('play').onclick=()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/JEeEApK-XqE?autoplay=1&playsinline=1&rel=0';f.title='Ee Shishirakaalam';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';document.getElementById('player').replaceChildren(f)};
 const box=document.getElementById('lamps');
 for(let i=0;i<29;i++){const d=document.createElement('div');d.className='lamp';box.append(d)}
 let started=false;
